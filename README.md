@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Nishad 👋
 
-<!--
-**Kraton17/Kraton17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Cybersecurity & Technology — Cardiff University (UK)  
+🎓 BCA — Kristu Jayanti University  
+🎯 OSCP Candidate  
+💻 Aspiring Penetration Tester  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+I am a cybersecurity enthusiast focused on offensive security and penetration testing.  
+Currently pursuing my Master's in Cybersecurity & Technology at Cardiff University while preparing for the OSCP certification.
+
+My primary interests include:
+
+- Network penetration testing
+- Web application security
+- Privilege escalation techniques
+- Enumeration methodologies
+- Red team tooling
