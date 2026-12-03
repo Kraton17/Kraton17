@@ -2,7 +2,7 @@
 
 Offensive security practitioner in Cardiff, UK. I work full attack chains against Active Directory and Linux in the lab, build the tooling that strips the repetitive parts out of a test, and write the work up so both the exploitation and the fix are clear. Looking for a junior role in penetration testing, red teaming or security, anywhere in the UK.
 
-MSc Cyber Security and Technology, Cardiff University (2025 to 2026). Working towards OSCP.
+MSc Cyber Security and Technology, Cardiff University (2025 to 2026). Enrolled on PEN-200, sitting the OSCP exam in 2027.
 
 ## What I do
 
@@ -23,6 +23,10 @@ MSc Cyber Security and Technology, Cardiff University (2025 to 2026). Working to
 
 - Cybersecurity intern at Caze Labs, Bengaluru (April to July 2024): triaged behavioural anomalies in UEBA workflows and validated them with senior engineers before escalation.
 - Volunteer crew at BSides Bristol and BSides Cheltenham (2026). Member of the winning team in Cardiff University's internal Capture the Flag competition.
+
+## Site
+
+Writeups, a client-format penetration test report, an Active Directory lab writeup and two things you can actually play with: [kraton17.github.io](https://kraton17.github.io)
 
 ## Contact
 
